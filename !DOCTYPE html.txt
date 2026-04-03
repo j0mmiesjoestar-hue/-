@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Volunteer Pulse</title>
+    <style>
+        :root {
+            --primary-blue: #2c3e50;
+            --emergency-red: #e74c3c;
+            --wellness-green: #27ae60;
+        }
+        body { font-family: 'Sarabun', sans-serif; line-height: 1.6; margin: 0; color: #333; }
+        header { background: var(--primary-blue); color: white; padding: 2rem; text-align: center; }
+        .container { width: 85%; margin: auto; padding: 2rem 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { border: 1px solid #ddd; padding: 1.5rem; border-radius: 10px; text-align: center; transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .compare-section { background: #f9f9f9; padding: 3rem 0; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th, td { border: 1px solid #ddd; padding: 1rem; text-align: left; }
+        th { background: var(--primary-blue); color: white; }
+        .footer { text-align: center; padding: 2rem; background: #eee; }
+        .medical-tag { display: inline-block; padding: 5px 15px; border-radius: 20px; color: white; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>THE PULSE</h1>
+    <p>จังหวะของอาสาสมัคร: จากสถานการณ์ปกติ สู่ภัยพิบัติ</p>
+</header>
+
+<div class="container">
+    <h2 style="text-align: center;">🧬 DNA ของอาสาสมัคร (ความเหมือน)</h2>
+    <div class="grid">
+        <div class="card"><h3>จิตสาธารณะ</h3><p>ความตั้งใจช่วยเหลือโดยไม่หวังผลตอบแทน</p></div>
+        <div class="card"><h3>ความเข้าใจ</h3><p>การเอาใจเขามาใส่ใจเรา (Empathy)</p></div>
+        <div class="card"><h3>จริยธรรม</h3><p>การเคารพศักดิ์ศรีและความเป็นส่วนตัว</p></div>
+    </div>
+</div>
+
+<section class="compare-section">
+    <div class="container">
+        <h2 style="text-align: center;">⚡ ความแตกต่างของจังหวะ</h2>
+        <table>
+            <tr>
+                <th>ปัจจัย</th>
+                <th>สถานการณ์ปกติ (Steady)</th>
+                <th>สถานการณ์ภัยพิบัติ (Emergency)</th>
+            </tr>
+            <tr>
+                <td><b>เป้าหมาย</b></td>
+                <td>การพัฒนาและยั่งยืน</td>
+                <td>การรักษาชีวิต (Life-saving)</td>
+            </tr>
+            <tr>
+                <td><b>ความเสี่ยง</b></td>
+                <td>ต่ำ - ควบคุมได้</td>
+                <td>สูง - เปลี่ยนแปลงตลอดเวลา</td>
+            </tr>
+            <tr>
+                <td><b>ทักษะ</b></td>
+                <td>ทักษะเฉพาะตามความสนใจ</td>
+                <td>ทักษะการแก้ปัญหาและกู้ชีพ</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<div class="container">
+    <h2 style="text-align: center;">🩺 มุมมองนักศึกษาแพทย์</h2>
+    <div class="grid">
+        <div class="card" style="border-top: 5px solid var(--wellness-green);">
+            <span class="medical-tag" style="background: var(--wellness-green);">Wellness Medicine</span>
+            <h3>อาสาปกติ</h3>
+            <p>เปรียบเสมือนการส่งเสริมสุขภาพและการป้องกัน เพื่อให้ชุมชนแข็งแกร่งมีภูมิคุ้มกัน</p>
+        </div>
+        <div class="card" style="border-top: 5px solid var(--emergency-red);">
+            <span class="medical-tag" style="background: var(--emergency-red);">Trauma Surgery</span>
+            <h3>อาสาภัยพิบัติ</h3>
+            <p>เปรียบเสมือนการผ่าตัดกู้ชีพที่ต้องแข่งกับเวลา เพื่อหยุดยั้งความสูญเสียให้เร็วที่สุด</p>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>นำเสนอโดย: นิสิตคณะแพทยศาสตร์ | Pulse of Volunteering Project</p>
+</div>
+
+</body>
+</html>
